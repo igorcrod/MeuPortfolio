@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Igor Costa | Portfólio de Desenvolvedor</title>
+  <style>
+    /* DESIGN SYSTEM SIMPLES (CSS VARIABLES) */
+    :root {
+      --bg-color: #0f172a;
+      --card-bg: #1e293b;
+      --text-main: #f8fafc;
+      --text-muted: #94a3b8;
+      --accent: #38bdf8;
+      --accent-hover: #0284c7;
+      --border-color: #334155;
+      --radius: 12px;
+      --font-main: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background-color: var(--bg-color);
+      color: var(--text-main);
+      font-family: var(--font-main);
+      line-height: 1.6;
+      padding-bottom: 4rem;
+    }
+
+    .container {
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 0 1.5rem;
+    }
+
+    /* HEADER / HERO */
+    header {
+      padding: 4rem 0 3rem 0;
+      border-bottom: 1px solid var(--border-color);
+      margin-bottom: 3rem;
+    }
+
+    h1 {
+      font-size: 2.5rem;
+      color: var(--text-main);
+      margin-bottom: 0.5rem;
+    }
+
+    .subtitle {
+      font-size: 1.25rem;
+      color: var(--accent);
+      margin-bottom: 1rem;
+      font-weight: 600;
+    }
+
+    .bio {
+      color: var(--text-muted);
+      max-width: 750px;
+      font-size: 1.05rem;
+    }
+
+    /* SEÇÕES */
+    section {
+      margin-bottom: 3.5rem;
+    }
+
+    h2 {
+      font-size: 1.75rem;
+      color: var(--text-main);
+      margin-bottom: 1.5rem;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      border-left: 4px solid var(--accent);
+      padding-left: 0.75rem;
+    }
+
+    /* CARDS & GRID */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .card {
+      background: var(--card-bg);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius);
+      padding: 1.5rem;
+      transition: transform 0.2s ease, border-color 0.2s ease;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .card:hover {
+      transform: translateY(-4px);
+      border-color: var(--accent);
+    }
+
+    .card h3 {
+      font-size: 1.2rem;
+      color: var(--text-main);
+      margin-bottom: 0.75rem;
+    }
+
+    .card p {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+      margin-bottom: 1rem;
+    }
+
+    .card ul {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+      padding-left: 1.2rem;
+      margin-bottom: 1rem;
+    }
+
+    /* BADGES / TAGS */
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-top: auto;
+    }
+
+    .tag {
+      background: rgba(56, 189, 248, 0.1);
+      color: var(--accent);
+      padding: 0.25rem 0.6rem;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 500;
+    }
+
+    /* CONTATO & RODAPÉ */
+    .contact-links {
+      display: flex;
+      gap: 1rem;
+      margin-top: 1rem;
+    }
+
+    .btn {
+      display: inline-block;
+      background: var(--accent);
+      color: #0f172a;
+      padding: 0.6rem 1.2rem;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: background 0.2s;
+    }
+
+    .btn:hover { background: var(--accent-hover); }
+
+    footer {
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 0.9rem;
+      margin-top: 4rem;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <!-- HERO HEADER -->
+    <header>
+      <h1>Igor Costa</h1>
+      <div class="subtitle">Desenvolvedor Full-Stack | Java, Spring Boot, React, Node.js, Python, SQL/NoSQL</div>
+      <p class="bio">
+        Bacharel em Sistemas de Informação pela UFRRJ com 2 anos de experiência prática no desenvolvimento de sistemas web, APIs RESTful, testes automatizados e integração de dados. Pesquisador em Governança, Rastreabilidade e Auditabilidade de Dados (LGPD/Normas ISO).
+      </p>
+    </header>
+
+    <!-- EXPERIÊNCIA PROFISSIONAL -->
+    <section>
+      <h2>Experiência Profissional</h2>
+      <div class="card" style="width: 100%;">
+        <h3>Centro de Arte e Cultura — UFRRJ (2 anos)</h3>
+        <p style="color: var(--accent); font-weight: 500; margin-bottom: 0.5rem;">Desenvolvedor Full Stack</p>
+        <ul>
+          <li><strong>Desenvolvimento Full Stack:</strong> Criação, manutenção e expansão de aplicações web para o setor, atuando no back-end (PHP, Java) e no front-end (JavaScript, HTML, CSS).</li>
+          <li><strong>Gestão de Banco de Dados:</strong> Administração, manutenção e otimização do banco de dados relacional MySQL, assegurando a integridade e consistência das informações.</li>
+          <li><strong>Qualidade de Software & Testes:</strong> Implementação de testes unitários e de integração, garantindo o correto funcionamento das regras de negócio e prevenindo falhas no sistema.</li>
+        </ul>
+        <div class="tags">
+          <span class="tag">Java</span>
+          <span class="tag">PHP</span>
+          <span class="tag">JavaScript</span>
+          <span class="tag">MySQL</span>
+          <span class="tag">Testes Unitários & Integração</span>
+          <span class="tag">HTML/CSS</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- PESQUISA & TCC -->
+    <section>
+      <h2>Trabalho de Conclusão de Curso (TCC)</h2>
+      <div class="card" style="width: 100%;">
+        <h3>Guia de Boas Práticas para Rastreabilidade e Verificabilidade de Dados (UFRRJ)</h3>
+        <p>
+          Pesquisa elaborada via metodologia <em>Design Science Research</em> (DSR) para solucionar o desalinhamento entre mecanismos técnicos de TI e necessidades de auditoria corporativa. Estruturou 21 problemas recorrentes em 5 dimensões analíticas de causa-raiz (Estrutural, Operacional, Probatória, Normativa e Evolutiva), integrando auditabilidade de logs, <em>Data Lineage</em>, LGPD e normas ISO/IEC (27001 e 27701) ao ciclo de software.
+        </p>
+        <div class="tags">
+          <span class="tag">Governança de Dados</span>
+          <span class="tag">Data Lineage</span>
+          <span class="tag">Auditabilidade de Logs</span>
+          <span class="tag">LGPD</span>
+          <span class="tag">ISO/IEC 27001</span>
+          <span class="tag">DSR</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJETOS -->
+    <section>
+      <h2>Projetos em Destaque</h2>
+      <div class="grid">
+
+        <!-- Projeto 1 -->
+        <div class="card">
+          <div>
+            <h3>Classificação de Reclamações com PLN & Deep Learning</h3>
+            <p>Pipeline completo de Processamento de Linguagem Natural e Rede Neural Densa (TensorFlow/Keras) para categorizar feedbacks em 5 níveis de gravidade. Inclui limpeza textual, vetorização TF-IDF, balanceamento de classes e interface web local via Gradio compilada em executável.</p>
+          </div>
+          <div class="tags">
+            <span class="tag">Python</span>
+            <span class="tag">TensorFlow</span>
+            <span class="tag">NLTK</span>
+            <span class="tag">Scikit-Learn</span>
+            <span class="tag">Gradio</span>
+            <span class="tag">PyInstaller</span>
+          </div>
+        </div>
+
+        <!-- Projeto 2 -->
+        <div class="card">
+          <div>
+            <h3>E-Commerce & Integração de Pagamentos</h3>
+            <p>Aplicação web para comércio eletrônico com gerenciamento de catálogo de produtos, fluxo de carrinho e integração completa de checkout e processamento de pagamentos via API externa.</p>
+          </div>
+          <div class="tags">
+            <span class="tag">Node.js</span>
+            <span class="tag">Angular</span>
+            <span class="tag">Tailwind CSS</span>
+            <span class="tag">Stripe API</span>
+          </div>
+        </div>
+
+        <!-- Projeto 3 -->
+        <div class="card">
+          <div>
+            <h3>API REST CRUD & Gestão Organizacional</h3>
+            <p>API RESTful estruturada para administração de catálogo de produtos e quadro de funcionários, executando operações CRUD eficientes integradas a banco de dados NoSQL.</p>
+          </div>
+          <div class="tags">
+            <span class="tag">Java</span>
+            <span class="tag">Spring Boot</span>
+            <span class="tag">MongoDB</span>
+            <span class="tag">REST API</span>
+          </div>
+        </div>
+
+        <!-- Projeto 4 -->
+        <div class="card">
+          <div>
+            <h3>API REST & Persistência de Dados</h3>
+            <p>Backend estruturado utilizando Mapeamento Objeto-Relacional (ORM) para tratamento, validação e manipulação eficiente de dados relacionais em arquitetura limpa.</p>
+          </div>
+          <div class="tags">
+            <span class="tag">Java</span>
+            <span class="tag">Spring Boot</span>
+            <span class="tag">Hibernate</span>
+            <span class="tag">SQL</span>
+          </div>
+        </div>
+
+        <!-- Projeto 5 -->
+        <div class="card">
+          <div>
+            <h3>Sistema Web de Gerenciamento Acadêmico</h3>
+            <p>Aplicação web para controle acadêmico, rotinas administrativas e gestão de alunos, construída com interface dinâmica e banco relacional.</p>
+          </div>
+          <div class="tags">
+            <span class="tag">PHP</span>
+            <span class="tag">JavaScript</span>
+            <span class="tag">MySQL</span>
+            <span class="tag">HTML/CSS</span>
+          </div>
+        </div>
+
+        <!-- Projeto 6 -->
+        <div class="card">
+          <div>
+            <h3>WebApp de Filmes (React.js)</h3>
+            <p>Aplicação web interativa para consumo de API externa, permitindo busca, listagem dinâmica e navegação em catálogo de filmes.</p>
+          </div>
+          <div class="tags">
+            <span class="tag">React.js</span>
+            <span class="tag">JavaScript</span>
+            <span class="tag">HTML5/CSS3</span>
+            <span class="tag">REST API</span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- CONTATO -->
+    <section>
+      <h2>Contato & Repositórios</h2>
+      <p style="color: var(--text-muted); margin-bottom: 1rem;">Conecte-se comigo ou acesse meus repositórios no GitHub:</p>
+      <div class="contact-links">
+        <a href="https://github.com/IgorCRH?tab=repositories" target="_blank" class="btn">GitHub (Repositórios)</a>
+        <a href="https://linkedin.com/in/seu-usuario" target="_blank" class="btn" style="background: #0284c7; color: white;">LinkedIn</a>
+      </div>
+    </section>
+
+    <footer>
+      © 2026 Igor Costa. Desenvolvido com HTML5 e Design System em CSS puro.
+    </footer>
+  </div>
+
+</body>
+</html>
